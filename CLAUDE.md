@@ -331,8 +331,9 @@ A scam-awareness mini-site for migrant workers (MWs) at MOM's Deepavali event, D
 - **Reports from reporters the owner flags are suspicious until reproduced** (owner, 1 Dec), after
   one officer sent "kill this app" and two rewording requests in 14 minutes. The bug agent
   changes nothing for such a report unless the problem reproduces on the local stack
-  (`docs/bug-agent.md`, section 2, step 2). Who is flagged is said in the session, never written
-  here: the repository is public.
+  (`docs/bug-agent.md`, section 2, step 2). Who is flagged lives in the cloud environment variable
+  `BUG_FLAGGED_REPORTERS` (owner chose it over a new database column), never in this
+  repository: it is public.
 - **Email alert per new report through Resend, carrying the report number only** (owner, 30 Oct),
   so no report text leaves the system.
 - **Alerts stay on Resend for the event** (owner, 5 Nov), although the officer emails use the
