@@ -328,6 +328,11 @@ A scam-awareness mini-site for migrant workers (MWs) at MOM's Deepavali event, D
   emailed, so a broken route cannot flood the inbox. A failed alert is recorded directly, never
   through `logError` again, so a broken email setup cannot loop. "Send test alerts" on the
   superadmin page (also open to the bug agent's token) sends one of each through the real paths.
+- **Reports from reporters the owner flags are suspicious until reproduced** (owner, 1 Dec), after
+  one officer sent "kill this app" and two rewording requests in 14 minutes. The bug agent
+  changes nothing for such a report unless the problem reproduces on the local stack
+  (`docs/bug-agent.md`, section 2, step 2). Who is flagged is said in the session, never written
+  here: the repository is public.
 - **Email alert per new report through Resend, carrying the report number only** (owner, 30 Oct),
   so no report text leaves the system.
 - **Alerts stay on Resend for the event** (owner, 5 Nov), although the officer emails use the
